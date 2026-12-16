@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added Sample realtime SSE subscription guidance, including direct streams, managed sample subscriptions, snapshot/change/heartbeat/reset frames, freshness, and bounded output.
 - Added an Enterprise installation and upgrade reference, including package verification, fresh offline installation, product upgrades, same-version Backend image maintenance, and post-install CLI connection; routed it from the main skill and README.
 - Added source-verified `@tier0/opcua-client` guidance for shared connections, browse/read/write/subscribe, WinCC compatibility, quality and queue diagnostics, plus an auto-start compact-batch UNS template; separated Tier0 and community OPC-UA routing.
 - Added a focused Flow HTTP endpoint reference for user-defined Node-RED `http in` routes, and explicitly prohibited routing Node-RED Admin APIs through `/flow/source/**` or `/flow/event/**`.
