@@ -145,7 +145,7 @@ Read the target sub skill or reference before executing a task-specific command.
 | User goal | Read |
 | --- | --- |
 | Install Enterprise, apply an offline upgrade, or maintain a Backend image | [installation/enterprise.md](installation/enterprise.md) |
-| Browse, search, read, write, history, create, update, delete, or restore UNS nodes/topics | `uns/SKILL.md` |
+| Browse, search, read, write, history, subscribe to Sample changes, create, update, delete, or restore UNS nodes/topics | `uns/SKILL.md` |
 | Create/delete MQTT credentials, publish messages, or subscribe continuously | `mqtt/SKILL.md` |
 | List, inspect, create, update, delete, export, or deploy Node-RED Flows; expose or call a user-defined `http in` endpoint | `flow/SKILL.md` |
 | List/filter project members on a deployment where the endpoint is enabled | `launchpad/members.md` |
@@ -168,8 +168,9 @@ Read the target sub skill or reference before executing a task-specific command.
 Flow names and UNS paths are often manually kept similar, but current APIs do not expose a guaranteed relation field. When the user asks about a named device or data point, check both UNS and Flow unless they explicitly ask for only one side.
 
 For continuous or event-driven UNS data, do not repeatedly poll `uns read` or
-the OpenAPI. Read `uns/references/realtime.md`; Tier0 CLI read commands are for
-snapshots and bounded queries.
+the OpenAPI. Read `uns/references/realtime.md`; use Sample SSE for live
+collection Sample changes, or MQTT/EventFlow for topic streams. Tier0 CLI read
+commands are for snapshots and bounded queries.
 
 ## Shell Notes
 
